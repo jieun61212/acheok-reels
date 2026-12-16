@@ -1,0 +1,6 @@
+anthropic>=2.19
+playwright
+requests
+python-dotenv
+imageio-ffmpeg
+pillow

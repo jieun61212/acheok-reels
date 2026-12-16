@@ -1,0 +1,10 @@
+.env
+data/
+out/
+logs/
+videos/
+today/
+backup/
+__pycache__/
+*.pyc
+.update_version

@@ -1,0 +1,147 @@
+{
+  "ratio": {
+    "money": 0.5,
+    "tips": 0.3,
+    "compare": 0.2
+  },
+  "topics": [
+    {
+      "title": "겨울 동파·보일러 고장, 수리비는 누가 낼까?",
+      "axis": "money",
+      "status": "done",
+      "no": 4
+    },
+    {
+      "title": "연말정산 '13월의 월급' 놓치는 항목 10가지",
+      "axis": "money",
+      "status": "done",
+      "no": 5
+    },
+    {
+      "title": "난방비 아끼는 정부 지원 총정리",
+      "axis": "money",
+      "status": "done",
+      "no": 6
+    },
+    {
+      "title": "카드값 연체하면 벌어지는 일 (1일차부터 90일차까지)",
+      "axis": "money",
+      "status": "done",
+      "no": 8
+    },
+    {
+      "title": "연령별 대한민국 평균 빚, 나는 어디쯤?",
+      "axis": "compare",
+      "status": "done",
+      "no": 9
+    },
+    {
+      "title": "겨울 결로·정전기 잡는 생활템 TOP 7",
+      "axis": "tips",
+      "status": "done",
+      "no": 7
+    },
+    {
+      "title": "2027년부터 달라지는 돈 제도",
+      "axis": "money",
+      "status": "done",
+      "no": 10
+    },
+    {
+      "title": "보증 서주면 생기는 현실 7가지",
+      "axis": "money",
+      "status": "done",
+      "no": 12
+    },
+    {
+      "title": "돈 못 모으는 사람들의 의외의 습관",
+      "axis": "compare",
+      "status": "done",
+      "no": 18
+    },
+    {
+      "title": "설 전에 부모님께 꼭 보여드릴 제도 10",
+      "axis": "money",
+      "status": "done",
+      "no": 24
+    },
+    {
+      "title": "생필품 교체 주기표",
+      "axis": "tips",
+      "status": "done",
+      "no": 15
+    },
+    {
+      "title": "새해 통장 쪼개기 5단계",
+      "axis": "money",
+      "status": "done",
+      "no": 25
+    },
+    {
+      "title": "보일러 틀기 전에 외풍부터 막으세요",
+      "axis": "tips",
+      "status": "done",
+      "no": 11
+    },
+    {
+      "title": "같은 돈 쓰고도 공제는 2배 차이",
+      "axis": "compare",
+      "status": "done",
+      "no": 13
+    },
+    {
+      "title": "알바·계약직도 퇴직금 받아요",
+      "axis": "money",
+      "status": "done",
+      "no": 14
+    },
+    {
+      "title": "내 이름으로 된 숨은 돈 찾는 곳",
+      "axis": "money",
+      "status": "done",
+      "no": 16
+    },
+    {
+      "title": "퇴사하면 실업급여 받을 수 있을까?",
+      "axis": "money",
+      "status": "done",
+      "no": 17
+    },
+    {
+      "title": "자취생 겨울 이것만 있으면 돼",
+      "axis": "tips",
+      "status": "done",
+      "no": 19
+    },
+    {
+      "title": "전세 계약 전 이거 안 보면 위험",
+      "axis": "money",
+      "status": "done",
+      "no": 20
+    },
+    {
+      "title": "국민연금 몇 살부터 받을까?",
+      "axis": "compare",
+      "status": "done",
+      "no": 21
+    },
+    {
+      "title": "알바 주휴수당 나도 받을 수 있나?",
+      "axis": "money",
+      "status": "done",
+      "no": 22
+    },
+    {
+      "title": "겨울철 차에 이거 없으면 고생",
+      "axis": "tips",
+      "status": "done",
+      "no": 23
+    },
+    {
+      "title": "새해 집 정리 이 템으로 끝",
+      "axis": "tips",
+      "status": "done",
+      "no": 26
+    }
+  ]
+}
